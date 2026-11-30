@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CrucibleCam: correção de descontinuidades com preservação dos requisitos de movimento | Barbudenge</title>
+  <meta name="description" content="Demonstração em vídeo da seleção de curvas, correção simultânea de ângulos e deslocamentos e preservação de um trecho de velocidade constante no CrucibleCam." />
+  <meta name="robots" content="index, follow" />
+  <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="author" content="Artur Henrique de Freitas Avelar" />
+  <meta name="google-adsense-account" content="ca-pub-5777194849710689" />
+  <link rel="canonical" href="https://barbudenge.github.io/pt-br/artigos/cruciblecam-correcao-descontinuidades-video.html" />
+  <link rel="alternate" hreflang="en" href="https://barbudenge.github.io/artigos/cruciblecam-correcao-descontinuidades-video.html" />
+  <link rel="alternate" hreflang="pt-BR" href="https://barbudenge.github.io/pt-br/artigos/cruciblecam-correcao-descontinuidades-video.html" />
+  <link rel="alternate" hreflang="x-default" href="https://barbudenge.github.io/artigos/cruciblecam-correcao-descontinuidades-video.html" />
+  <meta property="og:title" content="CrucibleCam: correção de descontinuidades com preservação dos requisitos de movimento" />
+  <meta property="og:description" content="Demonstração em vídeo da seleção de curvas, correção simultânea de ângulos e deslocamentos e preservação de um trecho de velocidade constante no CrucibleCam." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://barbudenge.github.io/pt-br/artigos/cruciblecam-correcao-descontinuidades-video.html" />
+  <meta name="article-cover" content="/figs/aulas/descont%20cruc.png" />
+  <meta property="og:image" content="https://barbudenge.github.io/figs/aulas/descont%20cruc.png" />
+  <meta property="article:published_time" content="2026-11-30" />
+  <meta property="article:modified_time" content="2026-11-30" />
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5777194849710689" crossorigin="anonymous"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="artigo.css" />
+  <link rel="stylesheet" href="../../language-switch.css" />
+  <link rel="stylesheet" href="/editorial.css" />
+  <script type="application/ld+json" data-seo="article">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://barbudenge.github.io/pt-br/artigos/cruciblecam-correcao-descontinuidades-video.html#article",
+        "mainEntityOfPage": { "@type": "WebPage", "@id": "https://barbudenge.github.io/pt-br/artigos/cruciblecam-correcao-descontinuidades-video.html" },
+        "headline": "CrucibleCam: correção de descontinuidades com preservação dos requisitos de movimento",
+        "description": "Demonstração em vídeo da seleção de curvas, correção simultânea de ângulos e deslocamentos e preservação de um trecho de velocidade constante no CrucibleCam.",
+        "url": "https://barbudenge.github.io/pt-br/artigos/cruciblecam-correcao-descontinuidades-video.html",
+        "inLanguage": "pt-BR",
+        "datePublished": "2026-11-30",
+        "dateModified": "2026-11-30",
+        "author": { "@type": "Person", "name": "Artur Henrique de Freitas Avelar", "url": "https://barbudenge.github.io/pt-br/sobre.html" },
+        "publisher": { "@type": "Organization", "name": "Barbudenge", "url": "https://barbudenge.github.io/pt-br/" },
+        "isPartOf": { "@id": "https://barbudenge.github.io/pt-br/artigos/#collection" },
+        "image": "https://barbudenge.github.io/figs/aulas/descont%20cruc.png"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://barbudenge.github.io/pt-br/artigos/cruciblecam-correcao-descontinuidades-video.html#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://barbudenge.github.io/pt-br/" },
+          { "@type": "ListItem", "position": 2, "name": "Artigos", "item": "https://barbudenge.github.io/pt-br/artigos/" },
+          { "@type": "ListItem", "position": 3, "name": "CrucibleCam: correção de descontinuidades com preservação dos requisitos de movimento", "item": "https://barbudenge.github.io/pt-br/artigos/cruciblecam-correcao-descontinuidades-video.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+<a class="editorial-skip" href="#article-content">Pular para o artigo</a>
+<header class="site-header">
+  <div class="container topbar">
+    <a href="../index.html" style="text-decoration:none;"><div class="brand">Barbu<span>denge</span></div></a>
+    <nav aria-label="Navegação principal">
+      <a href="../index.html">Início</a>
+      <a href="index.html">Artigos</a>
+      <a href="/projects/pt-br/">Projetos</a>
+      <a href="../sobre.html">Sobre</a>
+    </nav>
+    <div class="language-switch" role="group" aria-label="Idioma">
+      <a class="language-switch__option is-active" href="/pt-br/artigos/cruciblecam-correcao-descontinuidades-video.html" lang="pt-BR" hreflang="pt-BR" aria-current="page">PT</a>
+      <a class="language-switch__option" href="/artigos/cruciblecam-correcao-descontinuidades-video.html" lang="en" hreflang="en">EN</a>
+    </div>
+  </div>
+</header>
+<section class="hero">
+  <div class="container">
+    <span class="eyebrow">Software para projeto de cames</span>
+    <h1>CrucibleCam: correção de descontinuidades com preservação dos requisitos de movimento</h1>
+  </div>
+</section>
+<main class="container article-layout">
+  <article id="article-content" class="article-body">
+    <div class="video-embed" style="margin-top:0">
+      <iframe src="https://www.youtube.com/embed/0Il0HI0HEmk" title="CrucibleCam: demonstração da correção de descontinuidades" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <p><small>Por Artur Henrique de Freitas Avelar · Publicado em <time datetime="2026-11-30">30 de novembro de 2026</time> · <a href="https://www.youtube.com/watch?v=0Il0HI0HEmk">Assistir no YouTube</a></small></p>
+    <p class="lead">Este artigo descreve o vídeo acima, que demonstra recursos básicos do CrucibleCam por meio de um exemplo de correção de descontinuidades. A sequência apresenta a seleção de curvas de deslocamento, a busca automática e a correção de saltos de velocidade e aceleração, preservando um trecho especificado de velocidade constante.</p>
+    <details class="article-toc"><summary>Neste artigo</summary><nav aria-label="Seções do artigo"><ol><li><a href="#requirements">Requisitos de movimento</a></li><li><a href="#selection">Seleção de curvas e busca automática</a></li><li><a href="#correction">Métodos e objetivos de correção</a></li><li><a href="#locking">Preservação do trecho obrigatório</a></li><li><a href="#result">Interpretação do resultado</a></li></ol></nav></details>
+    <h2 id="requirements">Definição dos requisitos de movimento</h2>
+    <p>O exemplo estabelece uma subida total do seguidor de <strong>60 mm</strong>. Durante parte dessa subida, o seguidor deve se mover com velocidade constante ao longo de um intervalo angular de <strong>180°</strong>, com uma variação de deslocamento de <strong>50 mm</strong>. Esses valores constituem um requisito funcional que deve continuar atendido após a correção.</p>
+    <p>O ciclo é composto por quatro trechos: três de subida e um de retorno. O primeiro e o terceiro trechos de subida conectam a etapa de velocidade constante ao restante do ciclo. Juntos, eles completam os 10 mm restantes da subida, enquanto o retorno conduz o seguidor à posição inicial.</p>
+    <p>Na lista de trechos, β representa o intervalo angular e ΔL representa a variação de deslocamento. A lei de movimento determina como o deslocamento varia dentro de cada intervalo. O ciclo completo ocupa uma volta do came, correspondente a 360°.</p>
+    <figure class="article-figure figure-wide"><img src="../../figs/aulas/descont%20cruc.png" loading="lazy" alt="Exemplo no CrucibleCam com quatro trechos, subida de 50 mm em 180 graus com velocidade constante, perfil do came e gráficos SVAJ"><figcaption>A lista de trechos, o perfil do came e os gráficos SVAJ permitem examinar a especificação de movimento e as transições entre os trechos em conjunto.</figcaption></figure>
+    <h2 id="selection">Seleção manual de curvas ou busca automática</h2>
+    <p>O CrucibleCam dispõe de uma biblioteca de curvas de deslocamento. O projetista pode utilizar a biblioteca completa ou restringir as opções disponíveis a um subconjunto. No vídeo, são selecionadas apenas algumas curvas para facilitar o acompanhamento do exemplo.</p>
+    <p>No modo de seleção manual, o software apresenta curvas compatíveis com a sequência em construção. Se uma escolha impede a conclusão do ciclo de deslocamento, o programa informa que não existe solução viável. Essa indicação auxilia o projetista a identificar combinações que não permitem completar o ciclo requerido.</p>
+    <p>A busca automática oferece outra maneira de obter sequências candidatas. Uma das alternativas apresentadas no vídeo é idêntica à sequência selecionada manualmente. Uma sequência viável de curvas, entretanto, não garante velocidade e aceleração contínuas para os intervalos angulares e deslocamentos inicialmente atribuídos.</p>
+    <h2 id="correction">Escolha dos objetivos e métodos de correção</h2>
+    <p>Com os valores iniciais atribuídos aos trechos 1, 3 e 4, surgem descontinuidades de velocidade e aceleração. Os gráficos SVAJ — deslocamento, velocidade, aceleração e jerk, também denominado pulso — permitem identificar esses saltos nas junções entre os trechos.</p>
+    <p>A ferramenta de correção de descontinuidades oferece diferentes objetivos de otimização e métodos de correção. Na demonstração, a opção <strong>“All Options”</strong> gera uma solução para cada objetivo disponível. O método escolhido modifica <strong>β e ΔL simultaneamente</strong>, permitindo redistribuir em conjunto os intervalos angulares e as variações de deslocamento.</p>
+    <p>As alternativas correspondentes são apresentadas imediatamente. O projetista deve então verificar se as modificações propostas respeitam os requisitos funcionais do mecanismo.</p>
+    <h2 id="locking">Preservação do trecho de velocidade constante</h2>
+    <p>A subida com velocidade constante deve manter o intervalo original de 180° e o deslocamento de 50 mm. O CrucibleCam permite bloquear esse trecho antes da busca de soluções corrigidas. Seus parâmetros permanecem fixos, enquanto o software ajusta os trechos desbloqueados.</p>
+    <p>Um novo conjunto de alternativas é gerado sob essa restrição. No resultado demonstrado, os intervalos angulares e as variações de deslocamento dos trechos desbloqueados são modificados, eliminando as descontinuidades de velocidade e aceleração e preservando a etapa exigida de velocidade constante.</p>
+    <h2 id="result">Interpretação do resultado corrigido</h2>
+    <p>O procedimento mantém os requisitos e as restrições de movimento sob controle do projetista: definir o ciclo, selecionar curvas candidatas, identificar descontinuidades, escolher um método de correção e avaliar a solução revisada.</p>
+    <p>A automatização dos cálculos de compatibilidade reduz o trabalho algébrico manual extenso e repetitivo, tornando mais eficiente a passagem da especificação de movimento para um perfil de came mais suave. O resultado demonstrado é a remoção das descontinuidades de velocidade e aceleração; o vídeo não estabelece a continuidade do jerk. O movimento corrigido e o perfil ainda devem ser avaliados segundo os demais requisitos da aplicação pretendida.</p>
+    <div class="article-correction"><p>Dúvidas sobre a demonstração? Entre em contato pelo e-mail <a href="mailto:arturavelar@ufsj.edu.br">arturavelar@ufsj.edu.br</a>. · <a href="../sobre.html">Sobre o autor</a> · <a href="../privacy.html">Privacidade</a></p></div>
+  </article>
+  <aside>
+    <div class="sidebar-card">
+      <h3>Resumo do artigo</h3>
+      <ul class="meta-list">
+        <li>Publicado em 30 de novembro de 2026.</li>
+        <li>Subida de 60 mm com trecho de velocidade constante de 180°.</li>
+        <li>Correção simultânea de β e ΔL.</li>
+        <li>Bloqueio de parâmetros para preservar o deslocamento de 50 mm.</li>
+      </ul>
+    </div>
+    <div class="sidebar-card">
+      <h3>Continuar estudando</h3>
+      <ul>
+        <li><a href="https://barbudenge.github.io/lasmeufsj/cruciblecam/pt-br/">Baixar o CrucibleCam para Windows</a></li>
+        <li><a href="https://barbudenge.github.io/cruciblecam/pt-br/">Experimentar a versão web</a></li>
+        <li><a href="cruciblecam-desktop-windows.html">Conhecer o CrucibleCam para Windows</a></li>
+        <li><a href="camforge-correcao-descontinuidades-curva-svaj.html">Entender a correção de descontinuidades</a></li>
+        <li><a href="camforge-comparacao-curvas-deslocamento.html">Comparar as leis de movimento</a></li>
+        <li><a href="cames-curvas-deslocamento.html">Revisar curvas SVAJ</a></li>
+        <li><a href="cames-projeto-analitico.html">Continuar para o projeto analítico</a></li>
+      </ul>
+    </div>
+  </aside>
+</main>
+<footer>
+  <div class="container">
+    <p>© 2026 Barbudenge · <a href="../index.html">Página inicial</a> · <a href="../sobre.html">Sobre</a> · <a href="mailto:arturavelar@ufsj.edu.br">arturavelar@ufsj.edu.br</a></p>
+  </div>
+</footer>
+</body>
+</html>

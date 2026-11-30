@@ -22,6 +22,7 @@ https://barbudenge.github.io/artigos/camforge-correcao-descontinuidades-curva-sv
 https://barbudenge.github.io/artigos/camforge-exemplo-correcao-descontinuidades.html
 https://barbudenge.github.io/artigos/camforge-projeto-cames.html
 https://barbudenge.github.io/artigos/conferir-resultados-planetaria.html
+https://barbudenge.github.io/artigos/cruciblecam-correcao-descontinuidades-video.html
 https://barbudenge.github.io/artigos/cruciblecam-desktop-windows.html
 https://barbudenge.github.io/artigos/cruciblecam-recursos-basicos.html
 https://barbudenge.github.io/artigos/engrenagens-conicas-helicoidais-sem-fim.html
@@ -49,6 +50,7 @@ https://barbudenge.github.io/pt-br/artigos/camforge-correcao-descontinuidades-cu
 https://barbudenge.github.io/pt-br/artigos/camforge-exemplo-correcao-descontinuidades.html
 https://barbudenge.github.io/pt-br/artigos/camforge-projeto-cames.html
 https://barbudenge.github.io/pt-br/artigos/conferir-resultados-planetaria.html
+https://barbudenge.github.io/pt-br/artigos/cruciblecam-correcao-descontinuidades-video.html
 https://barbudenge.github.io/pt-br/artigos/cruciblecam-desktop-windows.html
 https://barbudenge.github.io/pt-br/artigos/cruciblecam-recursos-basicos.html
 https://barbudenge.github.io/pt-br/artigos/engrenagens-conicas-helicoidais-sem-fim.html
