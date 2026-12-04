@@ -2,3 +2,7 @@ User-agent: *
 Allow: /
 
 Sitemap: https://barbudenge.github.io/sitemap.xml
+Sitemap: https://barbudenge.github.io/sitemap.txt
+Sitemap: https://barbudenge.github.io/lasmeufsj/sitemap.xml
+Sitemap: https://barbudenge.github.io/engrenarium/sitemap.xml
+Sitemap: https://barbudenge.github.io/cruciblecam/sitemap.xml

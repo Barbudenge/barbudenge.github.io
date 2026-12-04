@@ -102,6 +102,15 @@ $sitemapIndex = @(
   "    <loc>$baseUrl/urls-sitemap.xml</loc>"
   "    <lastmod>$latestSitemapDate</lastmod>"
   '  </sitemap>'
+  '  <sitemap>'
+  "    <loc>$baseUrl/lasmeufsj/sitemap.xml</loc>"
+  '  </sitemap>'
+  '  <sitemap>'
+  "    <loc>$baseUrl/engrenarium/sitemap.xml</loc>"
+  '  </sitemap>'
+  '  <sitemap>'
+  "    <loc>$baseUrl/cruciblecam/sitemap.xml</loc>"
+  '  </sitemap>'
   '</sitemapindex>'
 )
 
