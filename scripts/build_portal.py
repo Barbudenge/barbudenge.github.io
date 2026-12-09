@@ -125,7 +125,7 @@ def catalog(pt, articles):
 <form class="filters" data-catalog-filter hidden role="search"><div><label for="search">{'Buscar nos títulos e resumos' if pt else 'Search titles and summaries'}</label><input id="search" type="search" placeholder="{'Ex.: velocidade, planetária, SVAJ' if pt else 'E.g. speed, planetary, SVAJ'}"></div><div><label for="topic">{'Assunto' if pt else 'Topic'}</label><select id="topic"><option value="">{'Todos os assuntos' if pt else 'All topics'}</option><option value="gears">{'Engrenagens e fundamentos' if pt else 'Gears & fundamentals'}</option><option value="planetary">{'Planetárias e transmissões' if pt else 'Planetary gears & transmissions'}</option><option value="cams">{'Cames e movimento' if pt else 'Cams & motion'}</option></select></div><button type="reset">{'Limpar' if pt else 'Clear'}</button></form>
 <p data-result-count role="status" aria-live="polite">{len(articles)} {'artigos' if pt else 'articles'}</p><p class="empty" data-empty hidden>{'Nenhum artigo encontrado. Tente outro termo ou limpe os filtros.' if pt else 'No articles found. Try another term or clear the filters.'}</p><div id="indice-completo"><span id="artigos-recentes"></span><div class="grid catalog-grid">'''
     for a in articles:
-        rendered = card(a,pt,False).replace('<h3>', '<h2>').replace('</h3>', '</h2>')
+        rendered = card(a,pt,a['topic'] == 'books').replace('<h3>', '<h2>').replace('</h3>', '</h2>')
         if a['slug'] == 'engrenagens-funcoes-perfil-nomenclatura.html':
             rendered = rendered.replace('class="card"', 'id="fundamentos-engrenagens" class="card"', 1)
         out += rendered

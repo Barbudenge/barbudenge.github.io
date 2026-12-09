@@ -38,6 +38,7 @@ https://barbudenge.github.io/artigos/transmissao-cvt-engrenarium.html
 https://barbudenge.github.io/artigos/transmissao-ford-modelo-t.html
 https://barbudenge.github.io/artigos/transmissao-ravigneaux.html
 https://barbudenge.github.io/artigos/trens-engrenagens-simples-compostos.html
+https://barbudenge.github.io/artigos/we-already-had-horses.html
 https://barbudenge.github.io/pt-br/artigos/aplicacoes-engrenagens-planetarias.html
 https://barbudenge.github.io/pt-br/artigos/cambio-manual-trens-engrenagens.html
 https://barbudenge.github.io/pt-br/artigos/cames-curvas-deslocamento.html
@@ -56,6 +57,7 @@ https://barbudenge.github.io/pt-br/artigos/cruciblecam-recursos-basicos.html
 https://barbudenge.github.io/pt-br/artigos/engrenagens-conicas-helicoidais-sem-fim.html
 https://barbudenge.github.io/pt-br/artigos/engrenagens-funcoes-perfil-nomenclatura.html
 https://barbudenge.github.io/pt-br/artigos/engrenagens-planetarias.html
+https://barbudenge.github.io/pt-br/artigos/ja-tinhamos-cavalos.html
 https://barbudenge.github.io/pt-br/artigos/nos-emendas-trabalhos-cordas-lasme.html
 https://barbudenge.github.io/pt-br/artigos/paradoxo-mecanico-ferguson.html
 https://barbudenge.github.io/pt-br/artigos/planetaria-composta-engrenarium.html
